@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="接口地址 (Base URL)"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/etBase"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="https://api.deepseek.com/v1"
+            android:inputType="textUri" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="API Key"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/etKey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="sk-..."
+            android:inputType="textPassword" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="模型名 (Model)"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/etModel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="deepseek-chat"
+            android:inputType="text" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:alpha="0.7"
+            android:textSize="13sp"
+            android:text="支持任何 OpenAI 兼容接口。例如：\n• OpenAI: https://api.openai.com/v1 , 模型 gpt-4o-mini\n• 智谱 GLM: https://open.bigmodel.cn/api/paas/v4 , 模型 glm-4v-flash\n• 通义千问: https://dashscope.aliyuncs.com/compatible-mode/v1 , 模型 qwen-vl-plus\n• Kimi: https://api.moonshot.cn/v1 , 模型 moonshot-v1-8k-vision-preview\n\n⚠️ 拍照题目里如果有图形、图表，必须填「支持图片输入（视觉/vision）」的模型，上面几个都支持。\n默认的 deepseek-chat 等纯文本模型看不到图片，只会看到 OCR 识别出的文字。\n\nKey 只保存在你手机本地。" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:text="保存" />
+
+    </LinearLayout>
+
+</ScrollView>
